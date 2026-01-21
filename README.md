@@ -2,6 +2,18 @@
 
 一个基于 AI 的知识卡片生成工具，可以将文章内容自动转换为精美的可视化卡片图片。
 
+## 📸 效果展示
+
+<div align="center">
+  <img src="docs/images/0c8b3d8f-63ed-4b9a-bf41-508e141d7a38.png" width="45%" />
+  <img src="docs/images/52e23257-f0f6-4735-a33a-b7d8768f7014.png" width="45%" />
+</div>
+
+<div align="center">
+  <img src="docs/images/bd1b0229-175e-42d3-82f1-52cd035e8f88.png" width="45%" />
+  <img src="docs/images/f727f30c-9478-47db-a99b-15c5f4c2e9d9.png" width="45%" />
+</div>
+
 ## ✨ 功能特点
 
 - 🤖 **AI 智能分析**：使用 AI 模型自动提取文章核心内容并结构化
